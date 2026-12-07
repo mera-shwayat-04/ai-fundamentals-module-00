@@ -1,0 +1,88 @@
+MESSAGE 1
+=========
+- Tool used:
+ChatGPT
+
+- Original prompt:
+write me an email for my boss
+
+- Result:
+ChatGPT asked me what I wanted to tell my boss ,
+and gave me examples of possible email purposes,
+such as requesting a day off, asking for a meeting, or giving a work update.
+
+- Improved prompt:
+hi, im project manager in lumio
+my company is moving its headquarters to the planet magrathea
+we are moving in 5 weeks
+i will ask my manager (marek) about exact date and time, what everyone has to prepare, what is covered, and so on.
+write me an email for my boss.
+
+- Result:
+ChatGPT generated a professional and polite email to Marek asking about the exact relocation date and time,
+employee preparations, company-covered expenses, and other instructions needed before the move.
+
+- What made the difference:
+Adding context about my role, the company’s relocation, the timeline, 
+and the specific questions I wanted to ask helped ChatGPT understand my situation
+and generate a more relevant and detailed email.
+
+MESSAGE 2
+=========
+
+- Tool used:
+  Gemini
+
+- Original prompt:
+  dinner idea
+
+- Result:
+  Gemini suggested four general dinner ideas: sheet pan chicken, Mujadara,
+  creamy tomato and spinach pasta, and halloumi wraps.
+  It also offered to customize the suggestions based on my preferences.
+
+- Improved prompt:
+  hi, i would like you to give me a dinner idea.
+  i live with my partner and 2 children, aged 9 and 6 (4 people at the table).
+  my company will be moving its headquarters to another planet in 5 weeks, 
+  so i need a dinner idea that is quick to prepare while packing moving boxes.
+
+- Result:
+  Gemini suggested a 15-minute sheet pan chicken fajita recipe for four people.
+  It provided ingredients and preparation steps,
+  considered the children by allowing them to customize their meals,
+  and suggested using one pan to reduce cleaning during the move.
+
+- What made the difference:
+  Adding information about my family,
+  the number of people, and my company's upcoming relocation helped Gemini understand my situation and
+  suggest a quick and practical dinner idea that fits my family's needs.
+
+MESSAGE 3
+==========
+
+- Tool used:
+  Gemini
+
+- Original prompt:
+  explain pensions
+
+- Result:
+  Gemini provided a detailed explanation of pensions,
+  including different types such as Defined Benefit, Defined Contribution, and State Pensions.
+  It also explained concepts like vesting, tax advantages, and retirement income.
+
+- Improved prompt:
+  My 9-year-old child asked me about pensions and why their grandmother doesn't work anymore.
+  Help me explain what a pension is in simple words that a 9-year-old can understand. 
+  Use an everyday example to make it easier for my child to understand.
+
+- Result:
+  Gemini explained pensions in simple, child-friendly language using everyday examples, 
+  such as a treasure chest and a savings jar.
+  It also included answers to questions a 9-year-old child might ask about retirement.
+
+- What made the difference:
+  Specifying the child's age, the context of the question, 
+  and asking for a simple explanation with an everyday example
+  helped Gemini provide a clearer and more age-appropriate answer.
