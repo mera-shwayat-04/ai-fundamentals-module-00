@@ -1,0 +1,49 @@
+1. NOTICE PERIOD IN THE LEASE
+
+Under Article 6.1 (Notice given by the tenant), the notice period required by the lease agreement is three (3) months.
+
+The lease states that the tenant may end the agreement at any time, subject to a notice period of three months. The notice must be given by recorded delivery with acknowledgement of receipt, by bailiff's notice, or delivered by hand against a signed receipt.
+
+2. REDUCED NOTICE PERIOD
+
+- Possible: Yes.
+- Reason(s):
+  - The property is located in Light City, Ursa Minor Beta, which is listed as a high-demand rental area in the Housing Code Appendix.
+  - The tenant's employer is relocating its headquarters to Magrathea. Employer relocation is also a valid reason for a reduced notice period.
+  - The tenant must state the reason in the notice letter and provide supporting proof when sending it. Otherwise, the three-month notice period applies.
+- Article(s) of the Housing Code:
+  - Article L-210: Defines the scope of the Housing Code and states that its provisions are mandatory.
+  - Article L-213: Provides for a reduced one-month notice period in specific cases, including high-demand rental areas and employer relocation.
+  - Article L-214: Specifies the accepted methods for giving notice.
+
+3. EARLIEST DEPARTURE
+
+- Letter sent: Today.
+- Estimated receipt by the landlord: Cannot be determined from the provided documents.
+- Earliest possible departure: One month after the landlord receives the notice letter, provided the tenant qualifies for the reduced notice period and supplies the required proof.
+- Compatible with the move in 5 weeks: Yes, provided the landlord receives the letter promptly and the tenant meets the requirements for the reduced notice period.
+- Explanation:
+
+  Under Article L-214, the notice period starts on the day the landlord receives the notice letter. Under Article L-215, the tenant owes rent and charges for the duration of the notice period, unless the home is occupied earlier by a new tenant with the landlord's agreement.
+
+  If the tenant qualifies for the reduced one-month notice period under Article L-213, leaving within five weeks may be possible. However, the exact departure date depends on the date the landlord receives the letter. If the tenant does not meet the requirements for the reduced notice period, the standard three-month notice period applies.
+
+4. FORBIDDEN CLAUSES
+
+The following clauses in the lease agreement are prohibited under Article L-220 of the Housing Code and are considered unwritten, meaning they have no legal effect.
+
++---------------------------+----------------------------------------------+--------------------------------------+
+| Lease clause (article)    | What it says                                 | Housing Code article that forbids it|
++---------------------------+----------------------------------------------+--------------------------------------+
+| Article 4.1 - Payment     | Requires the tenant to pay rent exclusively | Article L-220(a)                     |
+|                           | by direct debit from their bank account.    |                                      |
++---------------------------+----------------------------------------------+--------------------------------------+
+| Article 4.2 - Late        | Imposes a penalty of 10% of the rent per    | Article L-220(b)                     |
+| payment                   | week of delay.                              |                                      |
++---------------------------+----------------------------------------------+--------------------------------------+
+| Article 7.3 - Insurance   | Requires the tenant to use VOGON INSURANCE  | Article L-220(d)                     |
+|                           | exclusively for home insurance.             |                                      |
++---------------------------+----------------------------------------------+--------------------------------------+
+| Article 7.5 - Pets        | Strictly forbids keeping any pet in the     | Article L-220(c)                     |
+|                           | home.                                       |                                      |
++---------------------------+----------------------------------------------+--------------------------------------+
